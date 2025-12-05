@@ -1,0 +1,5 @@
+{
+  "name": "Copy of NeuroWalker Evolution",
+  "description": "Эволюционная симуляция обучения ходьбе с использованием нейронных сетей и генетических алгоритмов. Включает AI-ассистента на базе Gemini.",
+  "requestFramePermissions": []
+}
